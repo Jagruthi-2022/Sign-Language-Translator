@@ -1,0 +1,14 @@
+.venv/
+
+.idea/
+
+__pycache__/
+*.pyc
+
+#data
+Data/
+
+#loaded files
+extracted_landmarks.csv
+rf_model.pkl
+

@@ -1,0 +1,8 @@
+opencv-python
+cvzone
+numpy
+mediapipe==0.10.14
+pandas
+tqdm
+scikit-learn
+
